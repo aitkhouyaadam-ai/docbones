@@ -171,6 +171,8 @@ def test_openai_backend_calls_chat_completions(monkeypatch: pytest.MonkeyPatch) 
     seen: dict = {}
 
     class FakeResponse:
+        status_code = 200
+
         def raise_for_status(self) -> None: ...
 
         def json(self) -> dict:

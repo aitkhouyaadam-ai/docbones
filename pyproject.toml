@@ -55,5 +55,6 @@ known-first-party = ["core", "api"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 asyncio_mode = "auto"
 markers = ["integration: uses real external tools such as Tesseract"]
