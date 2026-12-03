@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Validate App Pack on save",
+  "description": "When an app.yaml is saved, validate the App Pack against the conventions and regenerate its smoke test.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["apps/*/app.yaml"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "An App Pack manifest was just saved. Run `uv run python scripts/validate_pack.py <the saved app.yaml path> --write-smoke-test`. If it prints ERROR, explain the problem in one sentence using .kiro/steering/app-pack-conventions.md and propose the fix. If it prints OK, run `uv run pytest -q tests/smoke` and report the result in one line."
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocBones</title>
+<meta name="description" content="The engine is the skeleton. Your app is the costume.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4C18 4 9 13 9 26c0 7 3 12 8 15v7c0 2 2 4 4 4h22c2 0 4-2 4-4v-7c5-3 8-8 8-15C55 13 46 4 32 4z' fill='%23F4EEE6'/%3E%3Ccircle cx='22.5' cy='28' r='5' fill='%23FF7A1A'/%3E%3Ccircle cx='41.5' cy='28' r='5' fill='%23FF7A1A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="db-app">
+  <!--HEADER-->
+  <div class="db-cols">
+    <section class="db-col-doc" aria-labelledby="doc-title">
+      <h2 class="db-h2" id="doc-title">Document</h2>
+      <p class="db-hint">PDF (even scanned), Word, Excel or CSV, up to 4 MB online.</p>
+      <label class="db-drop" id="drop">
+        <input type="file" id="file" accept=".pdf,.docx,.xlsx,.csv">
+        <span class="db-drop-title">Drop a file here</span>
+        <span class="db-hint">or click to choose one</span>
+      </label>
+      <p class="db-hint">Or try a sample:</p>
+      <div class="db-samples" id="samples"></div>
+      <div id="doc-card" aria-live="polite"><!--EMPTY_DOC--></div>
+      <details class="db-panel">
+        <summary>Ask the document anything</summary>
+        <form id="ask-form" class="db-ask">
+          <input id="ask-box" type="text" placeholder="How much notice must the client give?" aria-label="Question">
+          <button class="db-btn primary" type="submit">Ask</button>
+        </form>
+        <div id="ask-out" aria-live="polite"></div>
+      </details>
+    </section>
+    <section class="db-col-costumes" aria-labelledby="costumes-title">
+      <h2 class="db-h2" id="costumes-title">Costumes</h2>
+      <p class="db-hint">Each costume is an app built on the same engine.</p>
+      <div class="db-tabs" role="tablist" id="tabs"></div>
+      <div id="panels"></div>
+    </section>
+  </div>
+  <footer class="db-foot">
+    Online edition on Vercel: scanned pages are read by a vision model, passages are indexed
+    with hosted embeddings, and answers come from an LLM through Vercel AI Gateway.
+    API docs: <a href="/docs">/docs</a>. Informational only; not legal advice.
+  </footer>
+</main>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

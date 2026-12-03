@@ -1,0 +1,179 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write `pyproject.toml` with all dependencies": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795730845527
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795731857359
+      }
+    ],
+    "1.2 Write `.env.example`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795731862023
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795731913139
+      }
+    ],
+    "1. Create project scaffolding and configuration": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795731913349
+      }
+    ],
+    "2.1 Write `core/models.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795731916361
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732010734
+      }
+    ],
+    "2.3 Write unit tests for `core/models.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732013417
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732098853
+      }
+    ],
+    "2. Implement core data models": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732099032
+      }
+    ],
+    "3.1 Write `core/registry.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732101619
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732469225
+      }
+    ],
+    "3.2 Write unit tests for `core/registry.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732472146
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732529401
+      }
+    ],
+    "3. Implement loader registry": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732529536
+      }
+    ],
+    "4.1 Write `core/loaders/pdf.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732532172
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732593012
+      }
+    ],
+    "4.3 Write unit tests for `core/loaders/pdf.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795732595701
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733025011
+      }
+    ],
+    "4. Implement PDF loader": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733025160
+      }
+    ],
+    "5.1 Write `core/loaders/docx.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733028737
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733123864
+      }
+    ],
+    "5.2 Write unit tests for `core/loaders/docx.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733127324
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733217261
+      }
+    ],
+    "5. Implement DOCX loader": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733217858
+      }
+    ],
+    "6.1 Write `tests/integration/test_gate1.py`": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733220977
+      },
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733632772
+      }
+    ],
+    "6. Phase 1 integration gate": [
+      {
+        "executionId": "66c08c1f-ff67-40b6-93d2-7e78c464bcde",
+        "chatSessionId": "sess_819d5488-a628-4c95-9fd9-9cd321f21740",
+        "timestamp": 1795733633146
+      }
+    ]
+  }
+}

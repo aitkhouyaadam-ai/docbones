@@ -1,0 +1,23 @@
+name: academic
+display_name: "The Grimoire"
+description: "Course study helper: summaries, quizzes and quiz verification"
+
+tasks:
+  - id: summary
+    prompt: prompts/summary.md
+    output: DocumentSummary
+    retrieval:
+      k: 20
+
+  - id: quiz
+    prompt: prompts/quiz.md
+    output: QuizList
+    retrieval:
+      k: 15
+    python_check: check_quiz
+
+  - id: quiz_check
+    prompt: prompts/quiz_check.md
+    output: QuizCheckList
+    retrieval:
+      k: 10

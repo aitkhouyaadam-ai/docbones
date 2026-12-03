@@ -1,0 +1,12 @@
+﻿{
+  "mcpServers": {
+    "docbones": {
+      "command": "uv",
+      "args": ["run", "python", "mcp_server.py"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "disabled": false
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.env
+.venv
+.blobstore
+.chroma
+**/__pycache__
+.env.local
+.vercel

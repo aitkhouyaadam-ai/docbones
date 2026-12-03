@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Ingestion smoke test for new samples",
+  "description": "When a file is added to data/samples/, run the load -> clean -> chunk pipeline on it.",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": ["data/samples/*.pdf", "data/samples/*.docx", "data/samples/*.xlsx", "data/samples/*.csv"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A sample document was just added. Run `uv run python scripts/ingest_smoke.py <the new file path>` (it must finish within 60 seconds) and report its one-line result. If it prints FAIL, name the failing step and suggest the most likely cause."
+  }
+}

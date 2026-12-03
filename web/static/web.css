@@ -1,0 +1,44 @@
+
+/* ---- web edition: layout and controls that Gradio used to provide ---- */
+* { box-sizing: border-box; }
+html { background: var(--film); }
+body { margin: 0; min-height: 100vh; color: var(--bone); font-family: 'Atkinson Hyperlegible', sans-serif;
+  background: radial-gradient(1200px 420px at 50% -120px, rgba(107, 47, 214, .35), transparent 70%), var(--film); }
+.db-app { max-width: 1240px; margin: 0 auto; padding: 8px 16px 40px; }
+.db-cols { display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: start; }
+.db-col-doc, .db-col-costumes { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.db-drop { position: relative; display: grid; place-items: center; gap: 2px; min-height: 120px; padding: 16px;
+  border: 1px dashed var(--rule); border-radius: 14px; background: var(--lightbox); cursor: pointer; text-align: center; }
+.db-drop:hover, .db-drop.over { border-color: var(--pumpkin); }
+.db-drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.db-drop:focus-within { outline: 2px solid var(--pumpkin); outline-offset: 2px; }
+.db-drop-title { font-weight: 700; }
+.db-samples { display: flex; flex-wrap: wrap; gap: 8px; }
+.db-btn { font: inherit; font-weight: 700; border: 1px solid var(--rule); border-radius: 10px; padding: 8px 14px;
+  background: var(--lightbox-2); color: var(--bone); cursor: pointer; }
+.db-btn:hover { background: var(--rule); }
+.db-btn.primary { background: var(--pumpkin); border-color: var(--pumpkin); color: var(--film); }
+.db-btn.primary:hover { background: #FF9447; }
+.db-btn.small { padding: 6px 10px; font-size: .9rem; }
+.db-btn:disabled { opacity: .55; cursor: wait; }
+.db-btn:focus-visible, .db-tab:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--pumpkin); outline-offset: 2px; }
+.db-panel { background: var(--lightbox); border: 1px solid var(--rule); border-radius: 14px; padding: 10px 14px; }
+.db-panel summary { cursor: pointer; font-weight: 700; color: var(--bone); }
+.db-panel[open] summary { margin-bottom: 10px; }
+.db-ask { display: flex; gap: 8px; margin-bottom: 10px; }
+input[type=text], textarea { width: 100%; font: inherit; color: var(--bone); background: var(--film);
+  border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px; }
+textarea { resize: vertical; min-height: 64px; }
+label.db-label { color: var(--bone-dim); font-size: .9rem; display: block; margin-bottom: 4px; }
+.db-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--rule); overflow-x: auto; }
+.db-tab { font: inherit; font-size: 1rem; background: none; border: 0; border-bottom: 2px solid transparent;
+  color: var(--bone-dim); padding: 8px 12px; cursor: pointer; white-space: nowrap; }
+.db-tab[aria-selected=true] { color: var(--costume, var(--pumpkin)); border-bottom-color: var(--costume, var(--pumpkin)); }
+.db-tasks { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.db-tasks .db-btn.primary { background: var(--costume); border-color: var(--costume); }
+.db-raw pre { margin: 0; max-height: 360px; overflow: auto; font-size: .8rem; color: var(--bone-dim);
+  white-space: pre-wrap; word-break: break-word; }
+.db-foot { margin-top: 28px; color: var(--bone-dim); font-size: .85rem; border-top: 1px solid var(--rule); padding-top: 12px; }
+.db-foot a { color: var(--pumpkin); }
+@media (max-width: 860px) { .db-cols { grid-template-columns: 1fr; } .db-steps { flex-wrap: wrap; } }

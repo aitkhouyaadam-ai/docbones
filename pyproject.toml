@@ -1,0 +1,59 @@
+[project]
+name = "docbones"
+version = "0.1.0"
+description = "The engine is the skeleton. Your app is the costume."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+# Base dependencies = what the online (Vercel) edition needs: no PyTorch, Chroma or Gradio
+# (see core/cloud.py). The full local edition adds the "local" extra:
+#   uv sync --extra local --extra dev
+dependencies = [
+    "pymupdf",
+    "pytesseract",
+    "Pillow",
+    "python-docx",
+    "pandas",
+    "openpyxl",
+    "fastapi",
+    "python-multipart",
+    "httpx",
+    "vercel>=0.13",
+    "pydantic>=2.0",
+    "pyyaml",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+local = [
+    "sentence-transformers",
+    "chromadb",
+    "boto3",
+    "ollama",
+    "uvicorn[standard]",
+    "fastmcp",
+    "gradio",
+]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "hypothesis",
+    "httpx",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "N"]
+# Line length is enforced by `ruff format`; long string literals are allowed.
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["core", "api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = ["integration: uses real external tools such as Tesseract"]

@@ -1,0 +1,23 @@
+name: legal
+display_name: "The Crypt Keeper"
+description: "Contract review: clauses, risks and missing protections"
+disclaimer: "Informational only. Not legal advice."
+
+tasks:
+  - id: clauses
+    prompt: prompts/clauses.md
+    output: ClauseList
+    retrieval:
+      k: 20
+
+  - id: missing_clauses
+    prompt: prompts/missing_clauses.md
+    output: MissingClauseList
+    retrieval:
+      k: 20
+
+  - id: ask
+    prompt: prompts/ask.md
+    output: LegalAnswer
+    retrieval:
+      k: 8

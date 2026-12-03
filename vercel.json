@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{tests/**,scripts/**,.kiro/**,.vscode/**,ui_gradio.py,mcp_server.py,api/**,core/bootstrap.py,core/store/chroma_store.py,core/processing/embedder.py,data/samples/contract.pdf,data/samples/sales_paris.csv,data/samples/sample_contract.pdf}"
+    }
+  }
+}
